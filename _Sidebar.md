@@ -1,3 +1,3 @@
 サイドバー
-
-リンクとかおいてこうと思う
+--------
+- [Idea Note](https://github.com/seotok/Noukaku/wiki/IdeaNote)
