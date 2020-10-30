@@ -2,6 +2,14 @@
 --------
 - [Idea Note](https://github.com/seotok/Noukaku/wiki/IdeaNote)
 
+- [排水装置](https://github.com/seotok/Noukaku/wiki/排水装置)
+
+- [通信システム](https://github.com/seotok/Noukaku/wiki/通信システム)
+
+- [サーバー](https://github.com/seotok/Noukaku/wiki/サーバー)
+
+- [アプリ開発](https://github.com/seotok/Noukaku/wiki/アプリ開発)
+
 - [農革GitHubトップ](https://github.com/seotok/Noukaku)
 
 外部リンク
